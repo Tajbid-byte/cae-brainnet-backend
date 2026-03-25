@@ -633,7 +633,7 @@ footer {
 
   <div class="api-bar">
     <span class="api-label">API Endpoint</span>
-    <input type="text" id="api-url" value="http://localhost:8000" placeholder="https://your-backend.onrender.com">
+    <input type="text" id="api-url" value="https://cae-brainnet-backend.onrender.com" placeholder="https://your-backend.onrender.com">
     <button class="api-test-btn" onclick="testAPI()">Test Connection</button>
     <div class="api-msg" id="api-msg"></div>
   </div>
@@ -948,7 +948,7 @@ function showModel(card,name,desc) {
 }
 
 // ── API ───────────────────────────────────────────────────────────────────
-function apiBase(){ return (document.getElementById('api-url').value||'http://localhost:8000').replace(/\/$/,''); }
+function apiBase(){ return (document.getElementById('api-url').value||'https://cae-brainnet-backend.onrender.com').replace(/\/$/,''); }
 
 async function testAPI() {
   const msg=document.getElementById('api-msg');
